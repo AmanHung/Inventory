@@ -48,6 +48,28 @@
         .quantity-key { min-height: 44px; touch-action: manipulation; }
         .quantity-key:active { background: #dbeafe; }
         .quantity-editing .work-secondary { display: none; }
+
+        /* 目前輸入格：依包裝配色，切換欄位時隨焦點移動。 */
+        [data-inventory-card] input[data-quantity]:focus,
+        [data-inventory-card] input[type="date"]:focus {
+            background-color: #dbeafe;
+            border-color: #2563eb;
+            color: #1e40af;
+            outline: 2px solid #2563eb;
+            outline-offset: 2px;
+        }
+        [data-inventory-card] input[data-quantity="sm"]:focus {
+            background-color: #dcfce7;
+            border-color: #16a34a;
+            color: #166534;
+            outline-color: #16a34a;
+        }
+        [data-inventory-card] input[data-quantity="lo"]:focus {
+            background-color: #ffedd5;
+            border-color: #ea580c;
+            color: #9a3412;
+            outline-color: #ea580c;
+        }
     </style>
 </head>
 <body>
